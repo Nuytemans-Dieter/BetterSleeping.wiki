@@ -1,0 +1,1 @@
+Come back soon! This will explain how to use BetterSleeping with PlaceholderAPI.
