@@ -1,4 +1,4 @@
-# Placeholders
+# BetterSleeping Placeholders
 The list below contains all supported placeholders and an explanation of what they represent.
 * **%bettersleeping_current_sleepers%**
   
@@ -21,3 +21,5 @@ The list below contains all supported placeholders and an explanation of what th
 * **%bettersleeping_receiver%**
      
      Will be replaced by the player's name
+# Placeholders of other plugins
+All PlaceholderAPI placeholders can easily be used by adding them in any lang.yml message. If PlaceholderAPI is installed, they will be replaced right before being sent to the player. Console messages do not support placeholders.
