@@ -16,3 +16,7 @@ Giving permissions is still done with a permission management plugin like Permis
 * `/bs status` or `/bs s`
   * bettersleeping.status
   * By default, all players can execute this command. It displays current sleeping information and a few sleeping players' names when applicable.
+* `/bs night` or `/bs n`
+  * bettersleeping.night
+  * By default, only OPs can execute this command (but the command has to be enabled first in config.yml!). 
+  * This command disables skipping the night for a custom time (again, see config.yml)
