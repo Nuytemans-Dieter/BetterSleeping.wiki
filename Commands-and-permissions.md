@@ -1,6 +1,6 @@
 # Commands and permissions
 
-Giving permissions is still done with a permission management plugin like PermisionsEx, LuckPerms, GroupManager, etc. BetterSleeping has not the ability to set permissions. If you are not using a permissions plugin, the default permissions mentioned here will be used.
+Giving permissions has to be done with a permission management plugin like PermisionsEx, LuckPerms, GroupManager, etc. BetterSleeping has not the ability to set permissions. If you are not using a permissions plugin, the default permissions mentioned here will be used.
 
 * Sleeping bypass and `/bs skip`
   * bettersleeping.bypass OR essentials.sleepingignored
