@@ -4,19 +4,23 @@ Giving permissions is still done with a permission management plugin like Permis
 
 * Sleeping bypass and `/bs skip`
   * bettersleeping.bypass OR essentials.sleepingignored
-  * OPs have access to these permissions by default. In order for them to sleep, these permission nodes should be negated. Sleeping bypass permissions prevent a user from sleeping and they will not be counted towards the total amount of required players. Players in a bypassed gamemode (see [config.yml](https://github.com/Nuytemans-Dieter/BetterSleeping/blob/master/src/main/resources/config.yml)) also have this permission.
+  * Only OPs have access to these permissions by default.
+  * In order for them to sleep, these permission nodes should be negated. Sleeping bypass permissions prevent a user from sleeping and they will not be counted towards the total amount of required players. Players in a bypassed gamemode (see [config.yml](https://github.com/Nuytemans-Dieter/BetterSleeping/blob/master/src/main/resources/config.yml)) also have this permission
 * `/bs reload`
   * bettersleeping.reload
-  * OPs have access by default. This command reloads the configuration files without the need of a server restart. 
+  * OPs have access by default
+  * This command reloads the configuration files without the need of a complete server restart
 * `/bs help`
   * bettersleeping.help.user
-  * By default, everyone can execute this command. This will give a list of all available commands that the user has access to.
+  * By default, everyone can execute this command
+  * This will give a list of all available commands that the user has access to
   * bettersleeping.help.admin
   * Shows the list of all commands this admin has access to, including the required permission nodes.
 * `/bs status` or `/bs s`
   * bettersleeping.status
-  * By default, all players can execute this command. It displays current sleeping information and a few sleeping players' names when applicable.
+  * By default, all players can execute this command
+  * It displays current sleeping information and a few sleeping players' names when applicable
 * `/bs night` or `/bs n`
   * bettersleeping.night
-  * By default, only OPs can execute this command (but the command has to be enabled first in config.yml!). 
+  * By default, only OPs can execute this command (but the command has to be enabled first in config.yml!)
   * This command disables skipping the night for a custom time (again, see config.yml)
