@@ -4,8 +4,8 @@ Giving permissions has to be done with a permission management plugin like Permi
 
 * Sleeping bypass and `/bs skip`
   * bettersleeping.bypass OR essentials.sleepingignored
-  * Only OPs have access to these permissions by default.
-  * In order for them to sleep, these permission nodes should be negated. Sleeping bypass permissions prevent a user from sleeping and they will not be counted towards the total amount of required players. Players in a bypassed gamemode (see [config.yml](https://github.com/Nuytemans-Dieter/BetterSleeping/blob/master/src/main/resources/config.yml)) also have this permission
+  * No one has access to these permissions by default unless you are using an outdated BetterSleeping version (2.6.0 or earlier) or an outdated version of Essentials.
+  * If someone should not be counted towards the sleep total, they should get this permission. These players will not be able to sleep. Sleeping bypass permissions prevent a user from sleeping and they will not be counted towards the total amount of required players. Players in a bypassed gamemode (see [config.yml](https://github.com/Nuytemans-Dieter/BetterSleeping/blob/master/src/main/resources/config.yml)) also have this permission
 * `/bs reload`
   * bettersleeping.reload
   * OPs have access by default
