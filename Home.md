@@ -1,7 +1,22 @@
 Welcome to the BetterSleeping wiki!
 
 ## BetterSleeping v3
-BetterSleeping v3 will release soon! Come back later for more information.
+BetterSleeping v3 will release soon! I am currently updating all documentation. 
+Don't worry though, v2 wiki pages will not be moved or deleted. Please scroll down until you come across v2.
+
+### Commands and permissions
+
+#### [Commands](https://github.com/Nuytemans-Dieter/BetterSleeping/wiki/Commands)
+
+### Config files
+
+#### [Config](https://github.com/Nuytemans-Dieter/BetterSleeping/wiki/Config.yml)
+
+#### [Sleeping settings](https://github.com/Nuytemans-Dieter/BetterSleeping/wiki/Sleeping-settings)
+
+#### [Bypass permissions](https://github.com/Nuytemans-Dieter/BetterSleeping/wiki/Bypass-permissions)
+
+#### [Buffs](https://github.com/Nuytemans-Dieter/BetterSleeping/wiki/Buffs)
 
 ***
 
