@@ -1,1 +1,2 @@
+**BetterSleeping v2:**
 [Commands and permissions](https://github.com/Nuytemans-Dieter/BetterSleeping/wiki/Commands-and-permissions) | [Configuration](https://github.com/Nuytemans-Dieter/BetterSleeping/wiki/Configuration) | [PlaceholderAPI](https://github.com/Nuytemans-Dieter/BetterSleeping/wiki/PlaceholderAPI)
