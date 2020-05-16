@@ -22,5 +22,5 @@ The time will be set to day after enough players sleep for a while.
 #### Delay
 This specifies the time that players need to stay in bed before time is set to day.
 
-### Bed enter delay
+## Bed enter delay
 This option prevents spam. It specifies how long players need to wait before they can enter a bed, after leaving one. This value is measured in seconds.
