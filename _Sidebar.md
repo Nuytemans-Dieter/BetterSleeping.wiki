@@ -2,8 +2,6 @@
 
 ### BetterSleeping v3
 
-Please come back soon!
-
 #### Commands and permissions
 
 [Commands](https://github.com/Nuytemans-Dieter/BetterSleeping/wiki/Commands)
