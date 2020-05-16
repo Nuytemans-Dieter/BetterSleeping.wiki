@@ -1,0 +1,1 @@
+Check the default config by [clicking here](https://github.com/Nuytemans-Dieter/BetterSleeping/blob/v3.0.0/src/main/resources/sleeping_settings.yml).
