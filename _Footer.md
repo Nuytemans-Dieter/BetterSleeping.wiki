@@ -7,4 +7,5 @@
 
 
 **BetterSleeping v2:**
-[Commands and permissions](https://github.com/Nuytemans-Dieter/BetterSleeping/wiki/Commands-and-permissions) | [Configuration](https://github.com/Nuytemans-Dieter/BetterSleeping/wiki/Configuration) | [PlaceholderAPI](https://github.com/Nuytemans-Dieter/BetterSleeping/wiki/PlaceholderAPI)
+[Commands and permissions](https://github.com/Nuytemans-Dieter/BetterSleeping/wiki/Commands-and-permissions-v2) | [Configuration](https://github.com/Nuytemans-Dieter/BetterSleeping/wiki/Configuration-v2) | 
+[PlaceholderAPI](https://github.com/Nuytemans-Dieter/BetterSleeping/wiki/PlaceholderAPI-v2)
