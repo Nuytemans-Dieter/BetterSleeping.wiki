@@ -23,9 +23,9 @@ Don't worry though, v2 wiki pages will not be moved or deleted. Please scroll do
 ## BetterSleeping v2
 In this wiki you can find all documentation for config.yml, lang.yml, buffs.yml, BetterSleeping's commands & permissions and BetterSleeping's PlaceholderAPI Expansion.
 
-### [Commands and permissions](https://github.com/Nuytemans-Dieter/BetterSleeping/wiki/Commands-and-permissions)
+### [Commands and permissions](https://github.com/Nuytemans-Dieter/BetterSleeping/wiki/Commands-and-permissions-v2)
 Contains all supported commands and their permissions. A short description about each command is also provided.
-### [Configuration](https://github.com/Nuytemans-Dieter/BetterSleeping/wiki/Configuration)
+### [Configuration](https://github.com/Nuytemans-Dieter/BetterSleeping/wiki/Configuration-v2)
 Contains links to the default configuration files. Each of these files has a configuration guide in them by default.
-### [PlaceholderAPI](https://github.com/Nuytemans-Dieter/BetterSleeping/wiki/PlaceholderAPI)
+### [PlaceholderAPI](https://github.com/Nuytemans-Dieter/BetterSleeping/wiki/PlaceholderAPI-v2)
 BetterSleeping works nicely along PlaceholderAPI. This guide explains how to use BetterSleeping placeholders.
