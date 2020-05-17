@@ -23,4 +23,4 @@
 
 [Configuration](https://github.com/Nuytemans-Dieter/BetterSleeping/wiki/Configuration-v2)
 
-[PlaceholderAPI](https://github.com/Nuytemans-Dieter/BetterSleeping/wiki/PlaceholderAPI)
+[PlaceholderAPI](https://github.com/Nuytemans-Dieter/BetterSleeping/wiki/PlaceholderAPI-v2)
