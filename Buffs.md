@@ -8,6 +8,8 @@ Use the value in the field column to specify an effect. This column is marked be
 
 Every effect contains a time and level field. You can specify the time in seconds for which the effect stays active. The level can be specified as well and starts at one. Setting either one of these fields to 0 will disable the effect, the console will warn you on startup.
 
+The level may be an overpowered amount but it may cause unexpected behavior. A thumb of rule is to keep the level **below 90**.
+
 ## Sleeper buffs
 All players that slept will get every buff in this list.
 
