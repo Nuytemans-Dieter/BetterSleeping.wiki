@@ -16,6 +16,10 @@
 
 [Buffs](https://github.com/Nuytemans-Dieter/BetterSleeping/wiki/Buffs)
 
+#### Developer API
+
+[Dev API](https://github.com/Nuytemans-Dieter/BetterSleeping/wiki/Developer-API)
+
 ***
 ### BetterSleeping v2
 
