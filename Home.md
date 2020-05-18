@@ -18,6 +18,10 @@ Don't worry though, v2 wiki pages will not be moved or deleted. Please scroll do
 
 #### [Buffs](https://github.com/Nuytemans-Dieter/BetterSleeping/wiki/Buffs)
 
+### Developer API
+
+#### [Developer API](https://github.com/Nuytemans-Dieter/BetterSleeping/wiki/Developer-API)
+
 ***
 
 ## BetterSleeping v2
