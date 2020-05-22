@@ -1,8 +1,8 @@
 Welcome to the BetterSleeping wiki!
 
 ## BetterSleeping v3
-BetterSleeping v3 will release soon! I am currently updating all documentation. 
-Don't worry though, v2 wiki pages will not be moved or deleted. Please scroll down until you come across v2.
+BetterSleeping v3 is now [now available](https://www.spigotmc.org/resources/bettersleeping-1-13-1-15.60837/)! If you want to support me, feel free to get the [premium version](https://www.spigotmc.org/resources/bettersleeping-premium-1-13-1-15.78951/)!
+v2 wiki pages (for Minecraft 1.12) can still be found below.
 
 ### Commands and permissions
 
