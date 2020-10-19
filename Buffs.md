@@ -19,3 +19,20 @@ It is possible to apply negative effects as well.
 Players that did not sleep will get every debuff in this list.
 
 It is possible to apply positive effects as well.
+
+## Premium
+While the free version's configuration looks like this:
+```
+  speed:
+    time: 20
+    level: 1
+```
+Premium users also have the option to add a chance that this effect is given.
+The modified effect below will behave the same way as the one above, meaning that the `chance` parameter is completely optional.
+When changing it from `100` to `50` for example, each user will only have 50% chance of getting this effect. Keep in mind that buffs will only ever be given to sleepers and debuffs will only ever be dealt to non-sleepers regardless of the chance setting.
+```
+  speed:
+    time: 20
+    level: 1
+    chance: 100
+```
