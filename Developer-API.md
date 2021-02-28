@@ -1,5 +1,18 @@
 **BetterSleeping v3** comes equipped with a developer API. This API is used internally to give players their (non) sleeping (de)buffs. Currently only a single event is available but more may be added later.
 
+## Add BetterSleeping as a dependency
+This is easiest when working on a Maven project. Simply add the following dependency to your pom.xml.
+It is advised to always use the latest version, check the available versions [here](https://github.com/Nuytemans-Dieter?tab=packages&repo_name=BetterSleeping).
+``` 
+<dependency>
+  <groupId>be.dezijwegel.bettersleeping</groupId>
+  <artifactId>bettersleeping</artifactId>
+  <version>3.0.4</version>
+</dependency>
+```
+
+For non-Maven projects, please refer to your IDE's documentation on how to include a jar file.
+
 ## Event API
 BetterSleeping will fire [`TimeSetToDayEvent`](https://github.com/Nuytemans-Dieter/BetterSleeping/blob/v3.0.0/src/main/java/be/dezijwegel/bettersleeping/events/custom/TimeSetToDayEvent.java#L15) whenever the time changes to day for any reason.
 This event has several methods:
