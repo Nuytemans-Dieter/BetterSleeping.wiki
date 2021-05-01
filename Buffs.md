@@ -16,7 +16,7 @@ All players that slept will get every buff in this list.
 It is possible to apply negative effects as well.
 
 ## Non sleeper debuffs
-Players that did not sleep will get every debuff in this list.
+Players that did not sleep will get every debuff in this list. Everyone will receive debuffs if no one slept and time becomes day naturally.
 
 It is possible to apply positive effects as well.
 
