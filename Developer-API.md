@@ -4,11 +4,18 @@
 This is easiest when working on a Maven project. Simply add the following dependency to your pom.xml.
 It is advised to always use the latest version, check the available versions [here](https://github.com/Nuytemans-Dieter?tab=packages&repo_name=BetterSleeping).
 ``` 
-<dependency>
-  <groupId>be.dezijwegel.bettersleeping</groupId>
-  <artifactId>bettersleeping</artifactId>
-  <version>3.0.4</version>
-</dependency>
+	<repositories>
+		<repository>
+		    <id>jitpack.io</id>
+		    <url>https://jitpack.io</url>
+		</repository>
+	</repositories>
+
+	<dependency>
+	    <groupId>com.github.Nuytemans-Dieter</groupId>
+	    <artifactId>BetterSleeping</artifactId>
+	    <version>v3.0.6</version>
+	</dependency>
 ```
 
 For non-Maven projects, please refer to your IDE's documentation on how to include a jar file.
