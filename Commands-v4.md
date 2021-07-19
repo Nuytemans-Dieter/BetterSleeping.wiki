@@ -36,6 +36,8 @@ This page contains all `/bettersleeping` or in short `/bs` commands. Every comma
 ## Permissions
 These nodes are used to give access to all commands. This does not include the bypass permission `bettersleeping.bypass`. This is on purpose. Both nodes are completely identical, this is due to legacy support.
 
+One permission stands out: `bettersleeping.monsters_sleep`. This allows players to sleep with nearby monsters.
+
     bettersleeping.*:
             bettersleeping.help: true
             bettersleeping.reload: true
