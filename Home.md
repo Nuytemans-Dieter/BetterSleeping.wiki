@@ -1,7 +1,25 @@
 Welcome to the BetterSleeping wiki!
 
 ## BetterSleeping v4
-BetterSleeping v4 is under development and will improve stability by a lot, while providing more functionality, improving configurability (easier to edit but more options). All aboard the hype train!
+BetterSleeping v4 is out now! It massively improved stability, compared to v3 and allows easier and more detailed configuration.
+
+#### Commands and permissions
+
+[Commands](https://github.com/Nuytemans-Dieter/BetterSleeping/wiki/Commands-v4)
+
+[Bypass permissions](https://github.com/Nuytemans-Dieter/BetterSleeping/wiki/Bypass-permissions)
+
+#### Config files
+
+[Sleeping settings](https://github.com/Nuytemans-Dieter/BetterSleeping/wiki/Sleeping-settings-v4)
+
+[Buffs](https://github.com/Nuytemans-Dieter/BetterSleeping/wiki/Buffs)
+
+#### Developer API
+
+[Dev API (see Spigot)](https://www.spigotmc.org/resources/bettersleeping.60837/)
+
+***
 
 ## BetterSleeping v3
 BetterSleeping v3 is now [now available](https://www.spigotmc.org/resources/bettersleeping-1-13-1-15.60837/)! If you want to support me, feel free to get the [premium version](https://www.spigotmc.org/resources/bettersleeping-premium-1-13-1-15.78951/)!
