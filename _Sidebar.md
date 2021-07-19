@@ -4,7 +4,7 @@
 
 #### Commands and permissions
 
-[Commands](https://github.com/Nuytemans-Dieter/BetterSleeping/wiki/Commands-v4)
+[Commands & permissions](https://github.com/Nuytemans-Dieter/BetterSleeping/wiki/Commands-v4)
 
 [Bypass permissions](https://github.com/Nuytemans-Dieter/BetterSleeping/wiki/Bypass-permissions)
 
